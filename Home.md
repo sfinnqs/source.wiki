@@ -1,0 +1,1 @@
+Source is a [Bukkit](//bukkit.org) plugin designed to facilitate the sharing of source code.

@@ -1,0 +1,1 @@
+To get started using the Source plugin, first download the latest JAR file from the [Releases](//github.com/sfinnqs/source/releases) page. Then, restart your server.
